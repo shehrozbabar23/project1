@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <Style>
+    footer{
+    
+    padding: 40px 60px 20px;
+    background-color: #ffffff;
+
+  }
+  .footer-container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+   /* gap: 30px; */
+   align-items: center;
+   padding: 20px;
+  }
+  .footer-column{
+    flex: 1;
+    max-width: 300px;
+  }
+  .footer-logo img{
+    height: 60px;
+  }
+  .footer-logo{
+    margin-top: 10px;
+    font-weight: bold;
+  }
+  .footer-column h2{
+font-size: 16px;
+font-weight: bold;
+margin-bottom: 10px;
+color: #00144F;
+  }
+  .footer-column a{
+    display: block ;
+    text-decoration: none;
+  margin-bottom: 6px;
+  color: #505E86;
+  font-size: 16px;
+  }
+  .footer-bottom{
+    text-align: center;
+    padding-top: 10px;
+    margin-top: 10px;
+    border-top: 1px solid #9C9C9C;
+    font-size: 12px;
+    color: #505E86;
+  }
+ 
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: row;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    text-align: left;
+  }
+
+  .footer-container .footer-column {
+    flex: none;
+    width: auto;
+    margin-bottom: 0;
+    text-align: left;
+  }
+
+  .footer-container .footer-column img {
+    width: 24px;
+    height: 24px;
+    margin: 0 6px;
+  }
+
+  .footer-container .footer-logo {
+    display: none; 
+  }
+
+  .footer-bottom {
+    order: 1;
+  }
+
+  footer::after {
+    content: "";
+    display: block;
+    background-image: url('logog.jpg');
+    background-repeat: no-repeat;
+    background-size: 60px auto;
+    background-position: center;
+    height: 80px;
+    margin-top: 20px;
+  }
+}
+
+
+  </Style>
+</head>
+<body>
+   <footer>
+    <div class="footer-container">
+      <div class="footer-container footer-logo">
+        <img src="logog.jpg" alt=" footer logo">
+      </div>
+      <div class="footer-column">
+        <h2>Legal</h2>
+        <a href="#">Privacy policy</a>
+        <a href="#">Terms and Conditons</a>
+      </div>
+      <div class="footer-column">
+        <h2>Social</h2>
+        <img src="bxl-facebook.png" alt="">
+        <img src="instagram-logo.png" alt="">
+        <img src="bxl-twitter.png" alt="">
+        <img src="youtube-logo.png" alt="">
+      </div>
+    
+    </div>
+      <div class="footer-bottom">
+        <P>©2025, The Library of Alexandria | All Rights Reserved </P>
+      </div>
+  </footer>
+</body>
+</html>
